@@ -1,0 +1,3 @@
+model,pv_kw_original,battery_kwh_original,converter_kw_original,operating_cost_usd_yr_original,pv_kw_export,battery_kwh_export,converter_kw_export,operating_cost_usd_yr_export
+B,530,1445,188,48446,529.507920348037,1445.003,187.809816501202,48446.49
+C,556,1205,262,40696,462.202087341162,1198.002,210.468058312776,39486.06
