@@ -1,0 +1,9 @@
+Metric,Value,Unit
+Annual demand,650831.5999999999,kWh
+Average daily demand,1783.1002739726023,kWh/day
+Average power,74.29584474885843,kW
+Peak power,210.1,kW
+Minimum power,15.51,kW
+Load factor,35.36213457822867,%
+Standard deviation,38.055475408666446,kW
+95th percentile power,136.23199999999997,kW
